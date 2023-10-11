@@ -1,5 +1,5 @@
 ``` mermaid
-graph TD;
+graph RL;
 國產疫苗-->二期解盲成功就EUA;
 國產疫苗-->三期歐美標準才可EUA;
 二期解盲成功就EUA-->時效派;
