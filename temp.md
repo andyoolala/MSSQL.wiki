@@ -1,3 +1,5 @@
+--view_partition_tables.sql
+
 SELECT
 t.NAME AS TableName,
 s.Name AS SchemaName,
