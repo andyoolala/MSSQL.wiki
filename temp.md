@@ -114,3 +114,12 @@ GRANT UNMASK ON dbo.Membership to fdc;
 GRANT UNMASK ON dbo.Membership(column) to fdc;
 
 ```
+
+## check user's priveleges
+
+SELECT 
+    OBJECT_NAME(dp.major_id) AS object_name, 
+    USER_NAME(dp.grantee_principal_id) AS grantee, 
+    dp.permission_name, dp.state_desc 
+FROM sys.database_permissions dp 
+WHERE USER_NAME(dp.grantee_principal_id) IN ('$user_name');
