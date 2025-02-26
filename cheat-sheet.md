@@ -1,4 +1,4 @@
-## View Recently Error Log with table
+## View recently rrror log with table
 
 ```
 DECLARE  @SQLErrorLog TABLE
